@@ -1,89 +1,89 @@
-[19Dec2026 12:49:31.355] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--width, 1920, --height, 1080, --launchTarget, forgeclientuserdev, --version, 21.1.47, --assetIndex, asset-index, --assetsDir, /home/runner/.gradle/caches/minecraft/assets, --gameDir, ., --fml.neoForgeVersion, 21.1.47, --fml.fmlVersion, 4.0.24, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430]
-[19Dec2026 12:49:31.357] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
-[19Dec2026 12:49:31.359] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.4+main.d2e20e43 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1024-azure
-[19Dec2026 12:49:31.429] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Configuration file /home/runner/work/citizen/citizen/fm/run_client/config/fml.toml is not correct. Correcting
-[19Dec2026 12:49:31.430] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowHeight] was corrected from null to 480
-[19Dec2026 12:49:31.431] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [versionCheck] was corrected from null to true
-[19Dec2026 12:49:31.431] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowFBScale] was corrected from null to 1
-[19Dec2026 12:49:31.431] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [disableConfigWatcher] was corrected from null to false
-[19Dec2026 12:49:31.431] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowProvider] was corrected from null to fmlearlywindow
-[19Dec2026 12:49:31.431] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowWidth] was corrected from null to 854
-[19Dec2026 12:49:31.432] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowMaximized] was corrected from null to false
-[19Dec2026 12:49:31.432] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs
-[19Dec2026 12:49:31.432] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [disableOptimizedDFU] was corrected from null to true
-[19Dec2026 12:49:31.432] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
-[19Dec2026 12:49:31.433] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [maxThreads] was corrected from null to -1
-[19Dec2026 12:49:31.433] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
-[19Dec2026 12:49:31.456] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
-[19Dec2026 12:49:31.494] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/2af2f021d8e02a0220dc27a7a72b4666d66d44ca/sponge-mixin-0.15.2+mixin.0.8.7.jar%23123!/ Service=ModLauncher Env=CLIENT
-[19Dec2026 12:49:31.575] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.47.jar" [locator: neoforge devenv provider ([/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar])]
-[19Dec2026 12:49:31.592] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.47.jar" [locator: neoforge devenv provider ([/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar])]
-[19Dec2026 12:49:31.603] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "main" [locator: userdev mods and services, reader: mod manifest]
-[19Dec2026 12:49:31.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rinku-neoforge-api.jar" [locator: userdev mods and services, reader: mod manifest]
-[19Dec2026 12:49:31.616] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.47.jar" [locator: userdev mods and services, reader: mod manifest]
-[19Dec2026 12:49:31.619] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "konkrete-1.9.9-1.21-neoforge.jar" [locator: userdev mods and services, reader: mod manifest]
-[19Dec2026 12:49:31.621] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "melody-1.0.10-1.21-neoforge.jar" [locator: userdev mods and services, reader: mod manifest]
-[19Dec2026 12:49:31.624] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fancy-entity-renderer-neoforge-1.21-0.4.1.jar" [locator: userdev mods and services, reader: mod manifest]
-[19Dec2026 12:49:31.634] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.4.1.jar" [locator: userdev mods and services, reader: mod manifest]
-[19Dec2026 12:49:31.708] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: mixinextras-neoforge-0.4.1.jar. Using Mod File: /home/runner/.gradle/caches/modules-2/files-2.1/io.github.llamalad7/mixinextras-neoforge/0.4.1/eff97772ecd0dcf8e52cdbafd3b3ccec425f8314/mixinextras-neoforge-0.4.1.jar
-[19Dec2026 12:49:31.708] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
-[19Dec2026 12:49:31.889] [main/INFO] [net.neoforged.fml.loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [neoforge]
-[19Dec2026 12:49:33.010] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[19Dec2026 12:49:33.012] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
-[19Dec2026 12:49:33.033] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, 21.1.47, --gameDir, ., --assetsDir, /home/runner/.gradle/caches/minecraft/assets, --width, 1920, --height, 1080, --assetIndex, asset-index]
-[19Dec2026 12:49:33.083] [main/WARN] [mixin/]: Reference map 'melody.refmap.json' for melody.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:33.085] [main/WARN] [mixin/]: Reference map 'melody.refmap.json' for melody.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:33.085] [main/WARN] [mixin/]: Reference map 'rinku.refmap.json' for rinku.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:33.089] [main/WARN] [mixin/]: Reference map 'konkrete.refmap.json' for konkrete.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:33.089] [main/WARN] [mixin/]: Reference map 'konkrete.refmap.json' for konkrete.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:33.090] [main/WARN] [mixin/]: Reference map 'fancy_entity_renderer.refmap.json' for fancy_entity_renderer.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:33.092] [main/WARN] [mixin/]: Reference map 'fancymenu.refmap.json' for fancymenu.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:33.092] [main/WARN] [mixin/]: Reference map 'fancymenu.refmap.json' for fancymenu.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
-[19Dec2026 12:49:34.809] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 298 milliseconds
-[19Dec2026 12:49:35.096] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
-[19Dec2026 12:49:39.727] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[19Dec2026 12:49:39.729] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[19Dec2026 12:49:39.731] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[19Dec2026 12:49:39.732] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[19Dec2026 12:49:39.733] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[19Dec2026 12:49:40.301] [Rinku-Downloader/INFO] [net.minecraft.client.resources.ClientPackSource/]: java-cef commit: 2eb4ca2648bda91d1dfed81e9a37ba92e757aff9
-[19Dec2026 12:49:40.325] [Rinku-Downloader/INFO] [de.keksuccino.rinku.binarydownload.RinkuDownloader/]: Downloading JCEF asset archive.tar.gz.sha256 from https://github.com
-[19Dec2026 12:49:40.376] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar%23177!/assets/.mcassetsroot' uses unexpected schema
-[19Dec2026 12:49:40.376] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar%23177!/data/.mcassetsroot' uses unexpected schema
-[19Dec2026 12:49:40.409] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[19Dec2026 12:49:40.423] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
-[19Dec2026 12:49:40.705] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
-[19Dec2026 12:49:40.724] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.OffscreenTestClient/]: [FANCYMENU] Off-screen test client mode is active! The game window stays hidden and unfocused.
-[19Dec2026 12:49:40.939] [Rinku-Downloader/INFO] [de.keksuccino.rinku.binarydownload.RinkuDownloader/]: Downloading JCEF asset archive.tar.gz from https://github.com
-[19Dec2026 12:49:42.610] [modloading-worker-0/INFO] [de.keksuccino.melody.Melody/]: [MELODY] Loading v1.0.10 on NEOFORGE...
-[19Dec2026 12:49:42.613] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Loading v1.9.9 in client-side mode on NEOFORGE!
-[19Dec2026 12:49:42.613] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: ---------------------------
-[19Dec2026 12:49:42.616] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: KONKRETE SHIPS AND USES THE FOLLOWING LIBRARIES:
-[19Dec2026 12:49:42.616] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
-[19Dec2026 12:49:42.617] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Open Imaging Copyright © 2014 Dhyan Blum.
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Open Imaging is licensed under Apache-2.0.
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: JsonPath Copyright © 2017 Jayway.
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: JsonPath is licensed under Apache-2.0.
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Json-smart Copyright © netplex.
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Json-smart is licensed under Apache-2.0.
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Exp4j Copyright © Frank Asseg.
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Exp4j is licensed under Apache-2.0. https://github.com/fasseg/exp4j
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: ---------------------------
-[19Dec2026 12:49:42.618] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Server-side modules initialized and ready to use!
-[19Dec2026 12:49:42.630] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.47, for MC 1.21.1
-[19Dec2026 12:49:42.635] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.FancyMenu/]: [FANCYMENU] Loading v3.11.2 in client-side mode on NEOFORGE!
-[19Dec2026 12:49:42.637] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.FancyMenu/]: [FANCYMENU] Game launcher: Development environment (IDE or Gradle)
-[19Dec2026 12:49:42.676] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.util.rinku.BrowserHandler/]: [FANCYMENU] Starting initialization of BrowserHandler..
-[19Dec2026 12:49:42.680] [modloading-worker-0/WARN] [de.keksuccino.fancymenu.util.rinku.BrowserHandler/]: [FANCYMENU] Rinku not initialized yet! Registering FancyMenu's browser integration for Rinku's initialization phase.
-[19Dec2026 12:49:42.681] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] Starting initialization of RinkuVideoManager..
-[19Dec2026 12:49:42.681] [modloading-worker-0/WARN] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] Rinku not initialized yet! Will wait for Rinku to be ready before initializing RinkuVideoManager!
-[19Dec2026 12:49:42.764] [modloading-worker-0/INFO] [CitizenApercu/]: Banc d'essai Citizen actif
-[19Dec2026 12:49:43.603] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [fancymenu]
-[19Dec2026 12:49:43.634] [Render thread/INFO] [de.keksuccino.fancymenu.FancyMenuNeoForgeClientEvents/]: [FANCYMENU] Registered FancyMenu's resource reload listener via NeoForge API.
-[19Dec2026 12:49:43.818] [Render thread/ERROR] [com.mojang.text2speech.Narrator/]: Error while loading the narrator
+[19Dec2026 13:00:37.982] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--width, 1920, --height, 1080, --launchTarget, forgeclientuserdev, --version, 21.1.47, --assetIndex, asset-index, --assetsDir, /home/runner/.gradle/caches/minecraft/assets, --gameDir, ., --fml.neoForgeVersion, 21.1.47, --fml.fmlVersion, 4.0.24, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430]
+[19Dec2026 13:00:37.986] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[19Dec2026 13:00:37.987] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.4+main.d2e20e43 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1024-azure
+[19Dec2026 13:00:38.166] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Configuration file /home/runner/work/citizen/citizen/fm/run_client/config/fml.toml is not correct. Correcting
+[19Dec2026 13:00:38.168] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowHeight] was corrected from null to 480
+[19Dec2026 13:00:38.168] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [versionCheck] was corrected from null to true
+[19Dec2026 13:00:38.168] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowFBScale] was corrected from null to 1
+[19Dec2026 13:00:38.169] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [disableConfigWatcher] was corrected from null to false
+[19Dec2026 13:00:38.169] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowProvider] was corrected from null to fmlearlywindow
+[19Dec2026 13:00:38.169] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowWidth] was corrected from null to 854
+[19Dec2026 13:00:38.169] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowMaximized] was corrected from null to false
+[19Dec2026 13:00:38.170] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs
+[19Dec2026 13:00:38.170] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [disableOptimizedDFU] was corrected from null to true
+[19Dec2026 13:00:38.170] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[19Dec2026 13:00:38.171] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [maxThreads] was corrected from null to -1
+[19Dec2026 13:00:38.171] [main/INFO] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[19Dec2026 13:00:38.237] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
+[19Dec2026 13:00:38.294] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/2af2f021d8e02a0220dc27a7a72b4666d66d44ca/sponge-mixin-0.15.2+mixin.0.8.7.jar%23123!/ Service=ModLauncher Env=CLIENT
+[19Dec2026 13:00:38.421] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.47.jar" [locator: neoforge devenv provider ([/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar])]
+[19Dec2026 13:00:38.440] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.47.jar" [locator: neoforge devenv provider ([/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar])]
+[19Dec2026 13:00:38.454] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "main" [locator: userdev mods and services, reader: mod manifest]
+[19Dec2026 13:00:38.463] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rinku-neoforge-api.jar" [locator: userdev mods and services, reader: mod manifest]
+[19Dec2026 13:00:38.473] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.47.jar" [locator: userdev mods and services, reader: mod manifest]
+[19Dec2026 13:00:38.477] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "konkrete-1.9.9-1.21-neoforge.jar" [locator: userdev mods and services, reader: mod manifest]
+[19Dec2026 13:00:38.479] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "melody-1.0.10-1.21-neoforge.jar" [locator: userdev mods and services, reader: mod manifest]
+[19Dec2026 13:00:38.488] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fancy-entity-renderer-neoforge-1.21-0.4.1.jar" [locator: userdev mods and services, reader: mod manifest]
+[19Dec2026 13:00:38.501] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.4.1.jar" [locator: userdev mods and services, reader: mod manifest]
+[19Dec2026 13:00:38.583] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: mixinextras-neoforge-0.4.1.jar. Using Mod File: /home/runner/.gradle/caches/modules-2/files-2.1/io.github.llamalad7/mixinextras-neoforge/0.4.1/eff97772ecd0dcf8e52cdbafd3b3ccec425f8314/mixinextras-neoforge-0.4.1.jar
+[19Dec2026 13:00:38.584] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[19Dec2026 13:00:38.774] [main/INFO] [net.neoforged.fml.loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [neoforge]
+[19Dec2026 13:00:39.927] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[19Dec2026 13:00:39.932] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[19Dec2026 13:00:39.971] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, 21.1.47, --gameDir, ., --assetsDir, /home/runner/.gradle/caches/minecraft/assets, --width, 1920, --height, 1080, --assetIndex, asset-index]
+[19Dec2026 13:00:40.024] [main/WARN] [mixin/]: Reference map 'melody.refmap.json' for melody.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:40.025] [main/WARN] [mixin/]: Reference map 'melody.refmap.json' for melody.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:40.026] [main/WARN] [mixin/]: Reference map 'rinku.refmap.json' for rinku.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:40.030] [main/WARN] [mixin/]: Reference map 'konkrete.refmap.json' for konkrete.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:40.031] [main/WARN] [mixin/]: Reference map 'konkrete.refmap.json' for konkrete.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:40.032] [main/WARN] [mixin/]: Reference map 'fancy_entity_renderer.refmap.json' for fancy_entity_renderer.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:40.034] [main/WARN] [mixin/]: Reference map 'fancymenu.refmap.json' for fancymenu.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:40.037] [main/WARN] [mixin/]: Reference map 'fancymenu.refmap.json' for fancymenu.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[19Dec2026 13:00:41.970] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 295 milliseconds
+[19Dec2026 13:00:42.358] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[19Dec2026 13:00:47.640] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[19Dec2026 13:00:47.642] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[19Dec2026 13:00:47.644] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[19Dec2026 13:00:47.646] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[19Dec2026 13:00:47.647] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[19Dec2026 13:00:48.219] [Rinku-Downloader/INFO] [net.minecraft.client.resources.ClientPackSource/]: java-cef commit: 2eb4ca2648bda91d1dfed81e9a37ba92e757aff9
+[19Dec2026 13:00:48.264] [Rinku-Downloader/INFO] [de.keksuccino.rinku.binarydownload.RinkuDownloader/]: Downloading JCEF asset archive.tar.gz.sha256 from https://github.com
+[19Dec2026 13:00:48.266] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar%23177!/assets/.mcassetsroot' uses unexpected schema
+[19Dec2026 13:00:48.267] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/citizen/citizen/fm/neoforge/.gradle/repositories/ng_dummy_ng/net/neoforged/neoforge/21.1.47/neoforge-21.1.47.jar%23177!/data/.mcassetsroot' uses unexpected schema
+[19Dec2026 13:00:48.290] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[19Dec2026 13:00:48.302] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[19Dec2026 13:00:48.562] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[19Dec2026 13:00:48.578] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.OffscreenTestClient/]: [FANCYMENU] Off-screen test client mode is active! The game window stays hidden and unfocused.
+[19Dec2026 13:00:48.873] [Rinku-Downloader/INFO] [de.keksuccino.rinku.binarydownload.RinkuDownloader/]: Downloading JCEF asset archive.tar.gz from https://github.com
+[19Dec2026 13:00:49.345] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Loading v1.9.9 in client-side mode on NEOFORGE!
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: ---------------------------
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: KONKRETE SHIPS AND USES THE FOLLOWING LIBRARIES:
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Open Imaging Copyright © 2014 Dhyan Blum.
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Open Imaging is licensed under Apache-2.0.
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: JsonPath Copyright © 2017 Jayway.
+[19Dec2026 13:00:49.347] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: JsonPath is licensed under Apache-2.0.
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Json-smart Copyright © netplex.
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Json-smart is licensed under Apache-2.0.
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Exp4j Copyright © Frank Asseg.
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Exp4j is licensed under Apache-2.0. https://github.com/fasseg/exp4j
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: ---------------------------
+[19Dec2026 13:00:49.348] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Server-side modules initialized and ready to use!
+[19Dec2026 13:00:49.345] [modloading-worker-0/INFO] [de.keksuccino.melody.Melody/]: [MELODY] Loading v1.0.10 on NEOFORGE...
+[19Dec2026 13:00:49.375] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.47, for MC 1.21.1
+[19Dec2026 13:00:49.409] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.FancyMenu/]: [FANCYMENU] Loading v3.11.2 in client-side mode on NEOFORGE!
+[19Dec2026 13:00:49.411] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.FancyMenu/]: [FANCYMENU] Game launcher: Development environment (IDE or Gradle)
+[19Dec2026 13:00:49.490] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.util.rinku.BrowserHandler/]: [FANCYMENU] Starting initialization of BrowserHandler..
+[19Dec2026 13:00:49.493] [modloading-worker-0/WARN] [de.keksuccino.fancymenu.util.rinku.BrowserHandler/]: [FANCYMENU] Rinku not initialized yet! Registering FancyMenu's browser integration for Rinku's initialization phase.
+[19Dec2026 13:00:49.495] [modloading-worker-0/INFO] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] Starting initialization of RinkuVideoManager..
+[19Dec2026 13:00:49.495] [modloading-worker-0/WARN] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] Rinku not initialized yet! Will wait for Rinku to be ready before initializing RinkuVideoManager!
+[19Dec2026 13:00:49.598] [modloading-worker-0/INFO] [CitizenApercu/]: Banc d'essai Citizen actif
+[19Dec2026 13:00:50.455] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [fancymenu]
+[19Dec2026 13:00:50.499] [Render thread/INFO] [de.keksuccino.fancymenu.FancyMenuNeoForgeClientEvents/]: [FANCYMENU] Registered FancyMenu's resource reload listener via NeoForge API.
+[19Dec2026 13:00:50.609] [Render thread/ERROR] [com.mojang.text2speech.Narrator/]: Error while loading the narrator
 com.mojang.text2speech.Narrator$InitializeException: Failed to load library flite
 	at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:69) ~[text2speech-1.17.9.jar%23107!/:?]
 	at MC-BOOTSTRAP/text2speech@1.17.9/com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18) ~[text2speech-1.17.9.jar%23107!/:?]
@@ -193,29 +193,29 @@ Native library (linux-x86-64/libflite.so) not found in resource path (/home/runn
 		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.4.jar%23111!/:?]
 		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
 		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
-[19Dec2026 12:49:43.893] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_trialAvailable_FancyMenu()Z should be static as its target is
-[19Dec2026 12:49:43.893] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnreadNews_FancyMenu()Z should be static as its target is
-[19Dec2026 12:49:43.893] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnseenNotifications()Z should be static as its target is
-[19Dec2026 12:49:43.935] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/melody, mod/rinku, mod/konkrete, mod/neoforge, mod/fancy_entity_renderer, mod/fancymenu
-[19Dec2026 12:49:43.990] [Render thread/INFO] [de.keksuccino.fancymenu.customization.ScreenCustomization/]: [FANCYMENU] Initializing screen customization engine! Addons should NOT REGISTER TO REGISTRIES anymore now!
-[19Dec2026 12:49:43.996] [Forge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [fancy_entity_renderer] Starting version check at https://api.modrinth.com/updates/fancy-entity-renderer/forge_updates.json
-[19Dec2026 12:49:44.106] [Worker-Main-2/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
-[19Dec2026 12:49:44.360] [Forge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [fancy_entity_renderer] Found status: BETA Current: 0.4.1 Target: null
-[19Dec2026 12:49:44.856] [Worker-Main-2/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
-[19Dec2026 12:49:45.188] [Render thread/INFO] [de.keksuccino.fancymenu.FancyMenu/]: [FANCYMENU] Starting late client initialization phase..
-[19Dec2026 12:49:45.328] [Worker-Main-1/ERROR] [net.minecraft.Util/]: Invalid path in pack: neoforge:lang/README.txt, ignoring
-[19Dec2026 12:49:45.534] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
-[19Dec2026 12:49:45.613] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: ########## GL ERROR ##########
-[19Dec2026 12:49:45.613] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: @ Post startup
-[19Dec2026 12:49:45.613] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: 65547: X11: Standard cursor shape unavailable
-[19Dec2026 12:49:45.613] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: ########## GL ERROR ##########
-[19Dec2026 12:49:45.613] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: @ Post startup
-[19Dec2026 12:49:45.613] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: 65547: X11: Standard cursor shape unavailable
-[19Dec2026 12:49:45.731] [Render thread/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Client-side modules initialized and ready to use!
-[19Dec2026 12:49:45.751] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
-[19Dec2026 12:49:46.566] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
-[19Dec2026 12:49:46.566] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
-[19Dec2026 12:49:46.589] [Render thread/ERROR] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Error starting SoundSystem. Turning off sounds & music
+[19Dec2026 13:00:50.724] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_trialAvailable_FancyMenu()Z should be static as its target is
+[19Dec2026 13:00:50.724] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnreadNews_FancyMenu()Z should be static as its target is
+[19Dec2026 13:00:50.724] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnseenNotifications()Z should be static as its target is
+[19Dec2026 13:00:50.790] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/melody, mod/rinku, mod/konkrete, mod/neoforge, mod/fancy_entity_renderer, mod/fancymenu
+[19Dec2026 13:00:50.881] [Forge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [fancy_entity_renderer] Starting version check at https://api.modrinth.com/updates/fancy-entity-renderer/forge_updates.json
+[19Dec2026 13:00:50.883] [Render thread/INFO] [de.keksuccino.fancymenu.customization.ScreenCustomization/]: [FANCYMENU] Initializing screen customization engine! Addons should NOT REGISTER TO REGISTRIES anymore now!
+[19Dec2026 13:00:51.026] [Worker-Main-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[19Dec2026 13:00:51.187] [Forge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [fancy_entity_renderer] Found status: BETA Current: 0.4.1 Target: null
+[19Dec2026 13:00:51.469] [Worker-Main-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[19Dec2026 13:00:52.129] [Worker-Main-2/ERROR] [net.minecraft.Util/]: Invalid path in pack: neoforge:lang/README.txt, ignoring
+[19Dec2026 13:00:52.260] [Render thread/INFO] [de.keksuccino.fancymenu.FancyMenu/]: [FANCYMENU] Starting late client initialization phase..
+[19Dec2026 13:00:52.591] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
+[19Dec2026 13:00:52.640] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: ########## GL ERROR ##########
+[19Dec2026 13:00:52.640] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: @ Post startup
+[19Dec2026 13:00:52.640] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: 65547: X11: Standard cursor shape unavailable
+[19Dec2026 13:00:52.640] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: ########## GL ERROR ##########
+[19Dec2026 13:00:52.640] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: @ Post startup
+[19Dec2026 13:00:52.640] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: 65547: X11: Standard cursor shape unavailable
+[19Dec2026 13:00:52.699] [Render thread/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Client-side modules initialized and ready to use!
+[19Dec2026 13:00:52.745] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
+[19Dec2026 13:00:53.536] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[19Dec2026 13:00:53.536] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[19Dec2026 13:00:53.560] [Render thread/ERROR] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Error starting SoundSystem. Turning off sounds & music
 java.lang.IllegalStateException: Failed to open OpenAL device
 	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:229) ~[neoforge-21.1.47.jar%23177!/:?]
 	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.audio.Library.init(Library.java:83) ~[neoforge-21.1.47.jar%23177!/:?]
@@ -249,115 +249,118 @@ java.lang.IllegalStateException: Failed to open OpenAL device
 	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.4.jar%23111!/:?]
 	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
 	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
-[19Dec2026 12:49:46.598] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/]: [FANCYMENU] Reloading AudioResourceHandler after Minecraft SoundEngine reload..
-[19Dec2026 12:49:46.758] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
-[19Dec2026 12:49:46.774] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
-[19Dec2026 12:49:46.775] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
-[19Dec2026 12:49:46.777] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
-[19Dec2026 12:49:46.778] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
-[19Dec2026 12:49:46.784] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
-[19Dec2026 12:49:46.784] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
-[19Dec2026 12:49:46.785] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
-[19Dec2026 12:49:46.785] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
-[19Dec2026 12:49:46.952] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
-[19Dec2026 12:49:46.954] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
-[19Dec2026 12:49:46.955] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
-[19Dec2026 12:49:46.955] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
-[19Dec2026 12:49:46.956] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
-[19Dec2026 12:49:47.255] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[19Dec2026 12:49:47.401] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
-[19Dec2026 12:49:47.402] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.ResourceHandlers/]: [FANCYMENU] Reloading resources..
-[19Dec2026 12:49:47.403] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.preload.ResourcePreLoader/]: [FANCYMENU] Pre-loading resources..
-[19Dec2026 12:49:47.404] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.resources.audio.AudioEngineReloadHandler/]: [FANCYMENU] Sound engine reload detected. Releasing cached audio resources.
-[19Dec2026 12:49:47.413] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] Minecraft resource reload: FINISHED
-[19Dec2026 12:49:47.439] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: title_screen
-[19Dec2026 12:49:49.591] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
-[19Dec2026 12:49:49.600] [Render thread/INFO] [CitizenApercu/]: Écran titre atteint au tick 44
-[19Dec2026 12:49:49.641] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: de.keksuccino.rinku.binarydownload.RinkuDownloaderScreen
-[19Dec2026 12:49:55.160] [Render thread/INFO] [de.keksuccino.rinku.Rinku/]: [RINKU] Loading v3.0.4 on NeoForge (linux_amd64)..
-[19Dec2026 12:49:55.211] [Render thread/INFO] [de.keksuccino.rinku.util.CefUtil/]: Using persistent Rinku browser data directory: /home/runner/.local/share/rinku/cef-cache
-[19Dec2026 12:49:55.868] [Render thread/INFO] [de.keksuccino.fancymenu.util.rinku.ActionBridge/]: [FANCYMENU] Initializing ActionBridge message router
-[19Dec2026 12:49:55.869] [Render thread/INFO] [de.keksuccino.fancymenu.util.rinku.ActionBridge/]: [FANCYMENU] ActionBridge message router initialized successfully
-[19Dec2026 12:49:55.870] [Render thread/INFO] [de.keksuccino.fancymenu.util.rinku.BrowserHandler/]: [FANCYMENU] BrowserHandler successfully initialized!
-[19Dec2026 12:49:55.870] [Render thread/INFO] [de.keksuccino.rinku.Rinku/]: [RINKU] Successfully initialized!
-[19Dec2026 12:49:55.886] [Render thread/INFO] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager: Successfully extracted video player web resources
-[19Dec2026 12:49:55.886] [Render thread/INFO] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager successfully initialized!
-[19Dec2026 12:49:59.714] [Render thread/INFO] [CitizenApercu/]: Capture 01_menu_principal (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:00.957] [Render thread/INFO] [CitizenApercu/]: Capture 02_menu_survol_options (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:02.218] [Render thread/INFO] [CitizenApercu/]: Capture 03_menu_clic_rejoindre (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:03.312] [Render thread/INFO] [CitizenApercu/]: Capture 04_menu_survol_icone (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:03.547] [Render thread/WARN] [de.keksuccino.fancymenu.util.resource.resources.audio.ogg.OggAudio/]: [FANCYMENU] Delaying OGG audio load because OpenAL is not ready yet or still reloading. It will retry automatically once ready again: /home/runner/work/citizen/citizen/fm/run_client/config/fancymenu/assets/citizen/sons/clic_royal.ogg
-[19Dec2026 12:50:03.553] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: net.neoforged.neoforge.client.gui.ModListScreen
-[19Dec2026 12:50:05.623] [Render thread/INFO] [CitizenApercu/]: Capture 05_options (écran : net.neoforged.neoforge.client.gui.ModListScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:05.844] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: video_settings_screen
-[19Dec2026 12:50:07.961] [Render thread/INFO] [CitizenApercu/]: Capture 06_options_video (écran : net.minecraft.client.gui.screens.options.VideoSettingsScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:08.180] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: sound_options_screen
-[19Dec2026 12:50:10.081] [Render thread/INFO] [CitizenApercu/]: Capture 07_options_son (écran : net.minecraft.client.gui.screens.options.SoundOptionsScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:12.321] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: realms_main_screen
-[19Dec2026 12:50:12.330] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: realms_generic_error_screen
-[19Dec2026 12:50:15.401] [Render thread/INFO] [CitizenApercu/]: Capture 08_multijoueur (écran : com.mojang.realmsclient.gui.screens.RealmsGenericErrorScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:20.549] [Render thread/INFO] [CitizenApercu/]: Capture 09_credits (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:22.806] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: options_screen
-[19Dec2026 12:50:25.817] [Render thread/INFO] [CitizenApercu/]: Capture 10_boutique (écran : net.minecraft.client.gui.screens.options.OptionsScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:31.045] [Render thread/INFO] [CitizenApercu/]: Capture 11_mods (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:31.311] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: language_select_screen
-[19Dec2026 12:50:33.330] [Render thread/INFO] [CitizenApercu/]: Capture 12_langue (écran : net.minecraft.client.gui.screens.options.LanguageSelectScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:33.704] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: confirm_screen
-[19Dec2026 12:50:35.666] [Render thread/INFO] [CitizenApercu/]: Capture 13_confirmation (écran : net.minecraft.client.gui.screens.ConfirmScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:35.870] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: disconnected_screen
-[19Dec2026 12:50:37.827] [Render thread/INFO] [CitizenApercu/]: Capture 14_deconnexion (écran : net.minecraft.client.gui.screens.DisconnectedScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:40.364] [Render thread/INFO] [CitizenApercu/]: Capture 15_connexion (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:55.350] [Render thread/INFO] [CitizenApercu/]: Capture 16_apres_connexion (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:50:55.619] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: generic_dirt_message_screen
-[19Dec2026 12:50:56.507] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1290 recipes
-[19Dec2026 12:50:56.697] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1399 advancements
-[19Dec2026 12:50:57.093] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: progress_screen
-[19Dec2026 12:50:57.293] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
-[19Dec2026 12:50:57.293] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
-[19Dec2026 12:50:57.457] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: level_loading_screen
-[19Dec2026 12:51:04.554] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
-[19Dec2026 12:51:04.612] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
-[19Dec2026 12:51:05.387] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
-[19Dec2026 12:51:05.714] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
-[19Dec2026 12:51:06.440] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
-[19Dec2026 12:51:06.801] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 4 %
-[19Dec2026 12:51:07.203] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 18 %
-[19Dec2026 12:51:07.929] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 18 %
-[19Dec2026 12:51:08.294] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 22 %
-[19Dec2026 12:51:08.717] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 51 %
-[19Dec2026 12:51:09.444] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 51 %
-[19Dec2026 12:51:09.847] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 51 %
-[19Dec2026 12:51:09.883] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
-[19Dec2026 12:51:09.917] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
-[19Dec2026 12:51:09.917] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
-[19Dec2026 12:51:10.808] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 6197 ms
-[19Dec2026 12:51:11.953] [Render thread/INFO] [CitizenApercu/]: Capture 17_chargement_monde (écran : net.minecraft.client.gui.screens.LevelLoadingScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:51:12.076] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:8db566f0] logged in with entity id 28 at (8.5, 66.0, -8.5)
-[19Dec2026 12:51:12.215] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev a rejoint la partie
-[19Dec2026 12:51:12.485] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: receiving_level_screen
-[19Dec2026 12:51:13.467] [Render thread/INFO] [de.keksuccino.fancymenu.networking.packets.handshake.ClientSideHandshakePacketLogic/]: [FANCYMENU] Connected to a server with FancyMenu installed: local:E:6b5c976f
-[19Dec2026 12:51:13.468] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
-[19Dec2026 12:51:13.513] [Server thread/INFO] [de.keksuccino.fancymenu.networking.packets.handshake.ServerSideHandshakePacketLogic/]: [FANCYMENU] A client with FancyMenu installed joined the server: Dev
-[19Dec2026 12:51:17.677] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: pause_screen
-[19Dec2026 12:51:18.436] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[19Dec2026 12:51:18.474] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
-[19Dec2026 12:51:18.522] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
-[19Dec2026 12:51:18.533] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
-[19Dec2026 12:51:19.910] [Render thread/INFO] [CitizenApercu/]: Capture 18_pause (écran : net.minecraft.client.gui.screens.PauseScreen, GUI 480x270, échelle 4.0)
-[19Dec2026 12:51:21.067] [Render thread/INFO] [CitizenApercu/]: Banc d'essai Citizen terminé
-[19Dec2026 12:51:21.584] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
-[19Dec2026 12:51:22.064] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Déconnecté(e)
-[19Dec2026 12:51:22.065] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev a quitté la partie
-[19Dec2026 12:51:22.117] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
-[19Dec2026 12:51:22.180] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[19Dec2026 12:51:22.185] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[19Dec2026 12:51:22.185] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[19Dec2026 12:51:23.909] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
-[19Dec2026 12:51:24.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
-[19Dec2026 12:51:24.245] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
-[19Dec2026 12:51:24.253] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (essai_citizen): All chunks are saved
-[19Dec2026 12:51:24.253] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[19Dec2026 12:51:24.253] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[19Dec2026 12:51:24.253] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
-[19Dec2026 12:51:24.697] [Render thread/INFO] [de.keksuccino.fancymenu.util.rendering.ui.cursor.CursorHandler/]: [FANCYMENU] Releasing FancyMenu-owned GLFW cursors during client shutdown..
-[19Dec2026 12:51:24.698] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.ResourceHandlers/]: [FANCYMENU] Releasing all resources during client shutdown..
+[19Dec2026 13:00:53.567] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/]: [FANCYMENU] Reloading AudioResourceHandler after Minecraft SoundEngine reload..
+[19Dec2026 13:00:53.750] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[19Dec2026 13:00:53.767] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[19Dec2026 13:00:53.768] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[19Dec2026 13:00:53.770] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[19Dec2026 13:00:53.771] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[19Dec2026 13:00:53.780] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[19Dec2026 13:00:53.780] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[19Dec2026 13:00:53.781] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[19Dec2026 13:00:53.782] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[19Dec2026 13:00:54.013] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[19Dec2026 13:00:54.015] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[19Dec2026 13:00:54.016] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[19Dec2026 13:00:54.019] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[19Dec2026 13:00:54.020] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[19Dec2026 13:00:54.101] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[19Dec2026 13:00:54.352] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[19Dec2026 13:00:54.352] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.ResourceHandlers/]: [FANCYMENU] Reloading resources..
+[19Dec2026 13:00:54.356] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.preload.ResourcePreLoader/]: [FANCYMENU] Pre-loading resources..
+[19Dec2026 13:00:54.358] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.resources.audio.AudioEngineReloadHandler/]: [FANCYMENU] Sound engine reload detected. Releasing cached audio resources.
+[19Dec2026 13:00:54.372] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] Minecraft resource reload: FINISHED
+[19Dec2026 13:00:54.402] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: title_screen
+[19Dec2026 13:00:54.481] [Render thread/WARN] [de.keksuccino.fancymenu.util.resource.resources.audio.ogg.OggAudio/]: [FANCYMENU] Delaying OGG audio load because OpenAL is not ready yet or still reloading. It will retry automatically once ready again: /home/runner/work/citizen/citizen/fm/run_client/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+[19Dec2026 13:00:54.482] [Render thread/WARN] [de.keksuccino.fancymenu.util.resource.resources.audio.ogg.OggAudio/]: [FANCYMENU] Delaying OGG audio load because OpenAL is not ready yet or still reloading. It will retry automatically once ready again: /home/runner/work/citizen/citizen/fm/run_client/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+[19Dec2026 13:00:56.483] [Render thread/INFO] [de.keksuccino.fancymenu.util.window.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
+[19Dec2026 13:00:56.503] [Render thread/INFO] [CitizenApercu/]: Écran titre atteint au tick 36
+[19Dec2026 13:00:56.607] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: de.keksuccino.rinku.binarydownload.RinkuDownloaderScreen
+[19Dec2026 13:01:02.666] [Render thread/INFO] [de.keksuccino.rinku.Rinku/]: [RINKU] Loading v3.0.4 on NeoForge (linux_amd64)..
+[19Dec2026 13:01:02.735] [Render thread/INFO] [de.keksuccino.rinku.util.CefUtil/]: Using persistent Rinku browser data directory: /home/runner/.local/share/rinku/cef-cache
+[19Dec2026 13:01:03.041] [Render thread/INFO] [de.keksuccino.fancymenu.util.rinku.ActionBridge/]: [FANCYMENU] Initializing ActionBridge message router
+[19Dec2026 13:01:03.043] [Render thread/INFO] [de.keksuccino.fancymenu.util.rinku.ActionBridge/]: [FANCYMENU] ActionBridge message router initialized successfully
+[19Dec2026 13:01:03.044] [Render thread/INFO] [de.keksuccino.fancymenu.util.rinku.BrowserHandler/]: [FANCYMENU] BrowserHandler successfully initialized!
+[19Dec2026 13:01:03.045] [Render thread/INFO] [de.keksuccino.rinku.Rinku/]: [RINKU] Successfully initialized!
+[19Dec2026 13:01:03.086] [Render thread/INFO] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager: Successfully extracted video player web resources
+[19Dec2026 13:01:03.087] [Render thread/INFO] [de.keksuccino.fancymenu.util.rendering.video.rinku.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager successfully initialized!
+[19Dec2026 13:01:06.455] [Render thread/INFO] [CitizenApercu/]: Capture 01_menu_principal (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[19Dec2026 13:01:07.705] [Render thread/INFO] [CitizenApercu/]: Capture 02_menu_survol_options (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[19Dec2026 13:01:08.986] [Render thread/INFO] [CitizenApercu/]: Capture 03_menu_clic_rejoindre (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[19Dec2026 13:01:10.105] [Render thread/INFO] [CitizenApercu/]: Capture 04_menu_survol_icone (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[19Dec2026 13:01:10.353] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: options_screen
+[19Dec2026 13:01:12.314] [Render thread/INFO] [CitizenApercu/]: Capture 05_options (écran : net.minecraft.client.gui.screens.options.OptionsScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:12.571] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: video_settings_screen
+[19Dec2026 13:01:14.562] [Render thread/INFO] [CitizenApercu/]: Capture 06_options_video (écran : net.minecraft.client.gui.screens.options.VideoSettingsScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:14.822] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: sound_options_screen
+[19Dec2026 13:01:16.797] [Render thread/INFO] [CitizenApercu/]: Capture 07_options_son (écran : net.minecraft.client.gui.screens.options.SoundOptionsScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:19.108] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: join_multiplayer_screen
+[19Dec2026 13:01:22.068] [Render thread/INFO] [CitizenApercu/]: Capture 08_multijoueur (écran : net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:24.380] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: citizen_credits
+[19Dec2026 13:01:27.334] [Render thread/INFO] [CitizenApercu/]: Capture 09_credits (écran : de.keksuccino.fancymenu.customization.customgui.CustomGuiBaseScreen, GUI 640x360, échelle 3.0)
+[19Dec2026 13:01:29.605] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: citizen_boutique
+[19Dec2026 13:01:32.557] [Render thread/INFO] [CitizenApercu/]: Capture 10_boutique (écran : de.keksuccino.fancymenu.customization.customgui.CustomGuiBaseScreen, GUI 640x360, échelle 3.0)
+[19Dec2026 13:01:34.884] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: net.neoforged.neoforge.client.gui.ModListScreen
+[19Dec2026 13:01:37.799] [Render thread/INFO] [CitizenApercu/]: Capture 11_mods (écran : net.neoforged.neoforge.client.gui.ModListScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:38.056] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: language_select_screen
+[19Dec2026 13:01:40.062] [Render thread/INFO] [CitizenApercu/]: Capture 12_langue (écran : net.minecraft.client.gui.screens.options.LanguageSelectScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:40.329] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: confirm_screen
+[19Dec2026 13:01:42.296] [Render thread/INFO] [CitizenApercu/]: Capture 13_confirmation (écran : net.minecraft.client.gui.screens.ConfirmScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:42.586] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: disconnected_screen
+[19Dec2026 13:01:44.547] [Render thread/INFO] [CitizenApercu/]: Capture 14_deconnexion (écran : net.minecraft.client.gui.screens.DisconnectedScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:01:46.818] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: progress_screen
+[19Dec2026 13:01:46.920] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: connect_screen
+[19Dec2026 13:01:46.926] [Render thread/INFO] [net.minecraft.client.gui.screens.ConnectScreen/]: Connecting to mc312.boxtoplay.com, 26861
+[19Dec2026 13:01:47.205] [Render thread/INFO] [CitizenApercu/]: Capture 15_connexion (écran : net.minecraft.client.gui.screens.ConnectScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:02:02.122] [Render thread/INFO] [CitizenApercu/]: Capture 16_apres_connexion (écran : net.minecraft.client.gui.screens.DisconnectedScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:02:02.403] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: generic_dirt_message_screen
+[19Dec2026 13:02:03.455] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1290 recipes
+[19Dec2026 13:02:03.627] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1399 advancements
+[19Dec2026 13:02:04.178] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[19Dec2026 13:02:04.178] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[19Dec2026 13:02:04.360] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: level_loading_screen
+[19Dec2026 13:02:12.224] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[19Dec2026 13:02:12.372] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
+[19Dec2026 13:02:12.947] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
+[19Dec2026 13:02:13.437] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
+[19Dec2026 13:02:13.964] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 2 %
+[19Dec2026 13:02:14.539] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 18 %
+[19Dec2026 13:02:15.000] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 18 %
+[19Dec2026 13:02:15.478] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 18 %
+[19Dec2026 13:02:16.039] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 51 %
+[19Dec2026 13:02:16.513] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 51 %
+[19Dec2026 13:02:16.920] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Préparation de la zone d'apparition : 51 %
+[19Dec2026 13:02:17.451] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[19Dec2026 13:02:17.483] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[19Dec2026 13:02:17.484] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[19Dec2026 13:02:17.825] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 5453 ms
+[19Dec2026 13:02:18.612] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:28bafc0f] logged in with entity id 5 at (-383.5, 68.0, 179.5)
+[19Dec2026 13:02:18.722] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev a rejoint la partie
+[19Dec2026 13:02:18.919] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: receiving_level_screen
+[19Dec2026 13:02:19.694] [Render thread/INFO] [de.keksuccino.fancymenu.networking.packets.handshake.ClientSideHandshakePacketLogic/]: [FANCYMENU] Connected to a server with FancyMenu installed: local:E:9c8d8da3
+[19Dec2026 13:02:19.695] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[19Dec2026 13:02:19.739] [Server thread/INFO] [de.keksuccino.fancymenu.networking.packets.handshake.ServerSideHandshakePacketLogic/]: [FANCYMENU] A client with FancyMenu installed joined the server: Dev
+[19Dec2026 13:02:19.844] [Render thread/INFO] [CitizenApercu/]: Capture 17_chargement_monde (écran : net.minecraft.client.gui.screens.ReceivingLevelScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:02:23.582] [Render thread/INFO] [de.keksuccino.fancymenu.customization.layer.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: pause_screen
+[19Dec2026 13:02:24.607] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[19Dec2026 13:02:24.660] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
+[19Dec2026 13:02:24.701] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
+[19Dec2026 13:02:24.704] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
+[19Dec2026 13:02:26.526] [Render thread/INFO] [CitizenApercu/]: Capture 18_pause (écran : net.minecraft.client.gui.screens.PauseScreen, GUI 480x270, échelle 4.0)
+[19Dec2026 13:02:27.703] [Render thread/INFO] [CitizenApercu/]: Banc d'essai Citizen terminé
+[19Dec2026 13:02:28.229] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[19Dec2026 13:02:28.483] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Déconnecté(e)
+[19Dec2026 13:02:28.483] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev a quitté la partie
+[19Dec2026 13:02:28.499] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[19Dec2026 13:02:28.581] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[19Dec2026 13:02:28.583] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[19Dec2026 13:02:28.583] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[19Dec2026 13:02:30.531] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
+[19Dec2026 13:02:30.622] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
+[19Dec2026 13:02:30.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
+[19Dec2026 13:02:30.639] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (essai_citizen): All chunks are saved
+[19Dec2026 13:02:30.639] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19Dec2026 13:02:30.639] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19Dec2026 13:02:30.639] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[19Dec2026 13:02:30.871] [Render thread/INFO] [de.keksuccino.fancymenu.util.rendering.ui.cursor.CursorHandler/]: [FANCYMENU] Releasing FancyMenu-owned GLFW cursors during client shutdown..
+[19Dec2026 13:02:30.873] [Render thread/INFO] [de.keksuccino.fancymenu.util.resource.ResourceHandlers/]: [FANCYMENU] Releasing all resources during client shutdown..

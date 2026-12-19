@@ -40,8 +40,6 @@ S:global_slider_handle_inactive = '[source:local]/config/fancymenu/assets/citize
 B:global_slider_handle_nine_slice = 'false';
 S:global_button_click_sound = '[source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg';
 F:global_button_click_sound_volume = '0.8';
-S:global_menu_background_texture = '[source:local]/config/fancymenu/assets/citizen/fonds/royaume_interfaces.jpg';
-B:global_menu_background_preserve_aspect_ratio = 'true';
 
 ##[tutorial]
 B:show_welcome_screen = 'false';

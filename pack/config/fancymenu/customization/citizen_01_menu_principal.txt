@@ -1565,7 +1565,7 @@ element {
   sticky_anchor = false
   anchor_point = bottom-right
   x = -214
-  y = -48
+  y = -54
   width = 200
   height = 36
   stretch_x = false
@@ -1596,7 +1596,7 @@ element {
   sticky_anchor = false
   anchor_point = bottom-right
   x = -204
-  y = -44
+  y = -50
   width = 184
   height = 10
   stretch_x = false
@@ -1633,7 +1633,7 @@ element {
   sticky_anchor = false
   anchor_point = bottom-right
   x = -204
-  y = -35
+  y = -41
   width = 184
   height = 10
   stretch_x = false
@@ -1671,7 +1671,7 @@ element {
   sticky_anchor = false
   anchor_point = bottom-right
   x = -204
-  y = -35
+  y = -41
   width = 184
   height = 10
   stretch_x = false
@@ -1709,7 +1709,7 @@ element {
   sticky_anchor = false
   anchor_point = bottom-right
   x = -204
-  y = -26
+  y = -32
   width = 184
   height = 12
   stretch_x = false
@@ -1719,7 +1719,7 @@ element {
   load_once_per_session = false
   element_loading_requirement_container_identifier = rc_texte_motd
   [loading_requirement_container_meta:rc_texte_motd] = [groups:][instances:]
-  source = {"placeholder":"servermotd","values":{"ip":"mc312.boxtoplay.com:26861"}}
+  source = {"placeholder":"servermotd","values":{"ip":"mc312.boxtoplay.com:26861","line":"1"}}
   source_mode = direct
   interactable = false
   auto_line_wrapping = true

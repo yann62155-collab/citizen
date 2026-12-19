@@ -11,7 +11,8 @@ layout-meta {
   randomonlyfirsttime = false
   layout_index = 0
   universal_layout_whitelist = options_screen;video_settings_screen;sound_options_screen;controls_screen;key_binds_screen;mouse_settings_screen;language_select_screen;accessibility_options_screen;chat_options_screen;skin_customization_screen;online_options_screen;pack_selection_screen;telemetry_info_screen;join_multiplayer_screen;edit_server_screen;direct_join_server_screen;select_world_screen;create_world_screen;edit_world_screen;edit_game_rules_screen;experiments_screen;credits_and_attribution_screen;safety_screen;warning_screen;connect_screen;disconnected_screen;level_loading_screen;receiving_level_screen;generic_waiting_screen;generic_dirt_message_screen;progress_screen;confirm_screen;confirm_link_screen;alert_screen;popup_screen;error_screen;backup_confirm_screen;datapack_load_failure_screen;out_of_memory_screen;net.neoforged.neoforge.client.gui.ModListScreen;net.neoforged.neoforge.client.gui.ModMismatchDisconnectedScreen;net.neoforged.neoforge.client.gui.LoadingErrorScreen;
-  [loading_requirement_container_meta:rc_layout_citizen_02_interfaces] = [groups:][instances:]
+  [loading_requirement_container_meta:rc_layout_citizen_02_interfaces] = [groups:][instances:rc_layout_citizen_02_interfaces_0;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:rc_layout_citizen_02_interfaces_0] = 
 }
 
 menu_background {
@@ -79,8 +80,6 @@ scroll_list_customization {
   repeat_scroll_list_footer_texture = true
   show_screen_background_overlay_on_custom_background = false
   apply_vanilla_background_blur = false
-  scroll_list_header_texture = [source:local]/config/fancymenu/assets/citizen/textures/separateur_haut.png
-  scroll_list_footer_texture = [source:local]/config/fancymenu/assets/citizen/textures/separateur_bas.png
 }
 
 layout_action_executable_blocks {

@@ -180,7 +180,7 @@ element {
   load_once_per_session = false
   element_loading_requirement_container_identifier = rc_texte
   [loading_requirement_container_meta:rc_texte] = [groups:][instances:]
-  source = ^^^La boutique du royaume s'ouvre **en jeu**, avec la touche **F6**.^^^%n%%n%^^^Rejoignez le royaume pour découvrir les offres du moment.^^^%n%^^^Les conditions de vente sont consultables sur le site citizenrp.fr.^^^
+  source = ^^^%n%La boutique du royaume s'ouvre **en jeu**, avec la touche **F6**.%n%%n%Rejoignez le royaume pour découvrir les offres du moment.%n%Les conditions de vente sont consultables sur citizenrp.fr.%n%^^^
   source_mode = direct
   interactable = false
   auto_line_wrapping = true

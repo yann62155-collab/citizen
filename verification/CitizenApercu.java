@@ -166,7 +166,9 @@ public final class CitizenApercu {
         }
         ETAPES.add(index, new Etape(60, () -> mc.setScreen(new PauseScreen(true))));
         ETAPES.add(index + 1, new Etape(40, () -> capture("18_pause")));
-        ETAPES.add(index + 2, new Etape(20, () -> { LOG.info("Banc d'essai Citizen terminé"); mc.stop(); }));
+        ETAPES.add(index + 2, new Etape(5, () -> action("opengui", "options_screen")));
+        ETAPES.add(index + 3, new Etape(40, () -> capture("19_options_en_jeu")));
+        ETAPES.add(index + 4, new Etape(20, () -> { LOG.info("Banc d'essai Citizen terminé"); mc.stop(); }));
     }
 
     private static void surTick() {

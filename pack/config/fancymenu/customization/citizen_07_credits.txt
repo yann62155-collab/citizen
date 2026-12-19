@@ -180,7 +180,7 @@ element {
   load_once_per_session = false
   element_loading_requirement_container_identifier = rc_texte
   [loading_requirement_container_meta:rc_texte] = [groups:][instances:]
-  source = ^^^Serveur RP médiéval-fantastique · Saison 2^^^%n%%n%^^^**Fondateur et administration** — Ishawakiii^^^%n%^^^**Mods Citizen** — L'équipe Citizen^^^%n%^^^**Communauté** — Merci à tous les aventuriers du royaume^^^%n%^^^**Mods du pack** — Merci à leurs créateurs (liste dans le menu Mods)^^^%n%^^^**Interface** — FancyMenu par Keksuccino^^^%n%^^^**Typographie** — Cinzel par Natanael Gama (SIL Open Font License)^^^
+  source = ^^^%n%Serveur RP médiéval-fantastique · Saison 2%n%%n%**Fondateur et administration** — Ishawakiii%n%**Mods Citizen** — L'équipe Citizen%n%**Communauté** — Merci à tous les aventuriers du royaume%n%**Mods du pack** — Merci à leurs créateurs (voir Mods)%n%**Interface** — FancyMenu par Keksuccino%n%**Typographie** — Cinzel par Natanael Gama (SIL OFL)%n%^^^
   source_mode = direct
   interactable = false
   auto_line_wrapping = true

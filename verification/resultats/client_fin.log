@@ -1,7 +1,3 @@
-		at MC-BOOTSTRAP/fml_loader@4.0.24/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) ~[loader-4.0.24.jar%23131!/:4.0] {}
-		at MC-BOOTSTRAP/fml_loader@4.0.24/net.neoforged.fml.loading.targets.NeoForgeClientUserdevLaunchHandler.runService(NeoForgeClientUserdevLaunchHandler.java:23) ~[loader-4.0.24.jar%23131!/:4.0] {}
-		at MC-BOOTSTRAP/fml_loader@4.0.24/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.24.jar%23131!/:4.0] {}
-		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.4.jar%23111!/:?] {}
 		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.4.jar%23111!/:?] {}
 		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.4.jar%23111!/:?] {}
 		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.4.jar%23111!/:?] {}
@@ -10,28 +6,28 @@
 		at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.4.jar%23111!/:?] {}
 		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
 		at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
-[13:00:50] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_trialAvailable_FancyMenu()Z should be static as its target is
-[13:00:50] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnreadNews_FancyMenu()Z should be static as its target is
-[13:00:50] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnseenNotifications()Z should be static as its target is
-[13:00:50] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/melody, mod/rinku, mod/konkrete, mod/neoforge, mod/fancy_entity_renderer, mod/fancymenu
-[13:00:50] [Forge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [fancy_entity_renderer] Starting version check at https://api.modrinth.com/updates/fancy-entity-renderer/forge_updates.json
-[13:00:50] [Render thread/INFO] [de.ke.fa.cu.ScreenCustomization/]: [FANCYMENU] Initializing screen customization engine! Addons should NOT REGISTER TO REGISTRIES anymore now!
-[13:00:51] [Worker-Main-3/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
-[13:00:51] [Forge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [fancy_entity_renderer] Found status: BETA Current: 0.4.1 Target: null
-[13:00:51] [Worker-Main-3/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
-[13:00:52] [Worker-Main-2/ERROR] [minecraft/Util]: Invalid path in pack: neoforge:lang/README.txt, ignoring
-[13:00:52] [Render thread/INFO] [de.ke.fa.FancyMenu/]: [FANCYMENU] Starting late client initialization phase..
-[13:00:52] [Render thread/INFO] [de.ke.fa.ut.wi.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
-[13:00:52] [Render thread/ERROR] [mojang/Window]: ########## GL ERROR ##########
-[13:00:52] [Render thread/ERROR] [mojang/Window]: @ Post startup
-[13:00:52] [Render thread/ERROR] [mojang/Window]: 65547: X11: Standard cursor shape unavailable
-[13:00:52] [Render thread/ERROR] [mojang/Window]: ########## GL ERROR ##########
-[13:00:52] [Render thread/ERROR] [mojang/Window]: @ Post startup
-[13:00:52] [Render thread/ERROR] [mojang/Window]: 65547: X11: Standard cursor shape unavailable
-[13:00:52] [Render thread/INFO] [de.ke.ko.Konkrete/]: [KONKRETE] Client-side modules initialized and ready to use!
-[13:00:52] [Render thread/INFO] [de.ke.fa.ut.wi.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
-[13:00:53] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
-[13:00:53] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[13:59:17] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_trialAvailable_FancyMenu()Z should be static as its target is
+[13:59:17] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnreadNews_FancyMenu()Z should be static as its target is
+[13:59:17] [Render thread/INFO] [mixin/]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnseenNotifications()Z should be static as its target is
+[13:59:17] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/melody, mod/rinku, mod/konkrete, mod/neoforge, mod/fancy_entity_renderer, mod/fancymenu
+[13:59:17] [Render thread/INFO] [de.ke.fa.cu.ScreenCustomization/]: [FANCYMENU] Initializing screen customization engine! Addons should NOT REGISTER TO REGISTRIES anymore now!
+[13:59:17] [Forge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [fancy_entity_renderer] Starting version check at https://api.modrinth.com/updates/fancy-entity-renderer/forge_updates.json
+[13:59:18] [Worker-Main-3/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[13:59:18] [Forge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [fancy_entity_renderer] Found status: BETA Current: 0.4.1 Target: null
+[13:59:18] [Worker-Main-3/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[13:59:19] [Worker-Main-1/ERROR] [minecraft/Util]: Invalid path in pack: neoforge:lang/README.txt, ignoring
+[13:59:19] [Render thread/INFO] [de.ke.fa.FancyMenu/]: [FANCYMENU] Starting late client initialization phase..
+[13:59:20] [Render thread/INFO] [de.ke.fa.ut.wi.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
+[13:59:20] [Render thread/ERROR] [mojang/Window]: ########## GL ERROR ##########
+[13:59:20] [Render thread/ERROR] [mojang/Window]: @ Post startup
+[13:59:20] [Render thread/ERROR] [mojang/Window]: 65547: X11: Standard cursor shape unavailable
+[13:59:20] [Render thread/ERROR] [mojang/Window]: ########## GL ERROR ##########
+[13:59:20] [Render thread/ERROR] [mojang/Window]: @ Post startup
+[13:59:20] [Render thread/ERROR] [mojang/Window]: 65547: X11: Standard cursor shape unavailable
+[13:59:20] [Render thread/INFO] [de.ke.ko.Konkrete/]: [KONKRETE] Client-side modules initialized and ready to use!
+[13:59:20] [Render thread/INFO] [de.ke.fa.ut.wi.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
+[13:59:21] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[13:59:21] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
 ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
 ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
 ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
@@ -48,7 +44,7 @@ ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
 ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
 ALSA lib conf.c:5734:(snd_config_expand) [error.core] Evaluate error: No such file or directory
 ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
-[13:00:53] [Render thread/ERROR] [minecraft/SoundEngine]: Error starting SoundSystem. Turning off sounds & music
+[13:59:21] [Render thread/ERROR] [minecraft/SoundEngine]: Error starting SoundSystem. Turning off sounds & music
 java.lang.IllegalStateException: Failed to open OpenAL device
 	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:229) ~[neoforge-21.1.47.jar%23177!/:?] {re:classloading,pl:runtimedistcleaner:A}
 	at TRANSFORMER/minecraft@1.21.1/com.mojang.blaze3d.audio.Library.init(Library.java:83) ~[neoforge-21.1.47.jar%23177!/:?] {re:classloading,pl:runtimedistcleaner:A}
@@ -82,119 +78,123 @@ java.lang.IllegalStateException: Failed to open OpenAL device
 	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.4/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.4.jar%23111!/:?] {}
 	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
 	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
-[13:00:53] [Render thread/INFO] [minecraft/SoundEngine]: [FANCYMENU] Reloading AudioResourceHandler after Minecraft SoundEngine reload..
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
-[13:00:53] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
-[13:00:54] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
-[13:00:54] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
-[13:00:54] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
-[13:00:54] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
-[13:00:54] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
-[13:00:54] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[13:00:54] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
-[13:00:54] [Render thread/INFO] [de.ke.fa.ut.re.ResourceHandlers/]: [FANCYMENU] Reloading resources..
-[13:00:54] [Render thread/INFO] [de.ke.fa.ut.re.pr.ResourcePreLoader/]: [FANCYMENU] Pre-loading resources..
-[13:00:54] [Render thread/INFO] [de.ke.fa.ut.re.re.au.AudioEngineReloadHandler/]: [FANCYMENU] Sound engine reload detected. Releasing cached audio resources.
-[13:00:54] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] Minecraft resource reload: FINISHED
-[13:00:54] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: title_screen
-[13:00:54] [Render thread/WARN] [de.ke.fa.ut.re.re.au.og.OggAudio/]: [FANCYMENU] Delaying OGG audio load because OpenAL is not ready yet or still reloading. It will retry automatically once ready again: /home/runner/work/citizen/citizen/fm/run_client/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
-[13:00:54] [Render thread/WARN] [de.ke.fa.ut.re.re.au.og.OggAudio/]: [FANCYMENU] Delaying OGG audio load because OpenAL is not ready yet or still reloading. It will retry automatically once ready again: /home/runner/work/citizen/citizen/fm/run_client/config/fancymenu/assets/citizen/sons/clic_royal.ogg
-[13:00:56] [Render thread/INFO] [de.ke.fa.ut.wi.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
-[13:00:56] [Render thread/INFO] [CitizenApercu/]: Écran titre atteint au tick 36
-[13:00:56] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: de.keksuccino.rinku.binarydownload.RinkuDownloaderScreen
-[13:01:02] [Render thread/INFO] [de.ke.ri.Rinku/]: [RINKU] Loading v3.0.4 on NeoForge (linux_amd64)..
-[13:01:02] [Render thread/INFO] [de.ke.ri.ut.CefUtil/]: Using persistent Rinku browser data directory: /home/runner/.local/share/rinku/cef-cache
+[13:59:21] [Render thread/INFO] [minecraft/SoundEngine]: [FANCYMENU] Reloading AudioResourceHandler after Minecraft SoundEngine reload..
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[13:59:21] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[13:59:22] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[13:59:22] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[13:59:22] [Render thread/INFO] [de.ke.fa.ut.re.ResourceHandlers/]: [FANCYMENU] Reloading resources..
+[13:59:22] [Render thread/INFO] [de.ke.fa.ut.re.pr.ResourcePreLoader/]: [FANCYMENU] Pre-loading resources..
+[13:59:22] [Render thread/INFO] [de.ke.fa.ut.re.re.au.AudioEngineReloadHandler/]: [FANCYMENU] Sound engine reload detected. Releasing cached audio resources.
+[13:59:22] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] Minecraft resource reload: FINISHED
+[13:59:22] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: title_screen
+[13:59:22] [Render thread/WARN] [de.ke.fa.ut.re.re.au.og.OggAudio/]: [FANCYMENU] Delaying OGG audio load because OpenAL is not ready yet or still reloading. It will retry automatically once ready again: /home/runner/work/citizen/citizen/fm/run_client/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+[13:59:22] [Render thread/WARN] [de.ke.fa.ut.re.re.au.og.OggAudio/]: [FANCYMENU] Delaying OGG audio load because OpenAL is not ready yet or still reloading. It will retry automatically once ready again: /home/runner/work/citizen/citizen/fm/run_client/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+[13:59:24] [Render thread/INFO] [de.ke.fa.ut.wi.WindowHandler/]: [FANCYMENU] Custom window icon successfully updated!
+[13:59:24] [Render thread/INFO] [CitizenApercu/]: Écran titre atteint au tick 33
+[13:59:24] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: de.keksuccino.rinku.binarydownload.RinkuDownloaderScreen
+[13:59:25] [Render thread/INFO] [de.ke.ri.Rinku/]: [RINKU] Loading v3.0.4 on NeoForge (linux_amd64)..
+[13:59:25] [Render thread/INFO] [de.ke.ri.ut.CefUtil/]: Using persistent Rinku browser data directory: /home/runner/.local/share/rinku/cef-cache
 initialize on Thread[#119,JCEF-Lifecycle,5,main] with library path /home/runner/work/citizen/citizen/fm/run_client/rinku-libraries/jcef-v1/linux_amd64/2eb4ca2648bda91d1dfed81e9a37ba92e757aff9
-[13:01:03] [Render thread/INFO] [de.ke.fa.ut.ri.ActionBridge/]: [FANCYMENU] Initializing ActionBridge message router
-[13:01:03] [Render thread/INFO] [de.ke.fa.ut.ri.ActionBridge/]: [FANCYMENU] ActionBridge message router initialized successfully
-[13:01:03] [Render thread/INFO] [de.ke.fa.ut.ri.BrowserHandler/]: [FANCYMENU] BrowserHandler successfully initialized!
-[13:01:03] [Render thread/INFO] [de.ke.ri.Rinku/]: [RINKU] Successfully initialized!
-[13:01:03] [Render thread/INFO] [de.ke.fa.ut.re.vi.ri.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager: Successfully extracted video player web resources
-[13:01:03] [Render thread/INFO] [de.ke.fa.ut.re.vi.ri.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager successfully initialized!
-[13:01:06] [Render thread/INFO] [CitizenApercu/]: Capture 01_menu_principal (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
-[13:01:07] [Render thread/INFO] [CitizenApercu/]: Capture 02_menu_survol_options (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
-[13:01:08] [Render thread/INFO] [CitizenApercu/]: Capture 03_menu_clic_rejoindre (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
-[13:01:10] [Render thread/INFO] [CitizenApercu/]: Capture 04_menu_survol_icone (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
-[13:01:10] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: options_screen
-[13:01:12] [Render thread/INFO] [CitizenApercu/]: Capture 05_options (écran : net.minecraft.client.gui.screens.options.OptionsScreen, GUI 480x270, échelle 4.0)
-[13:01:12] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: video_settings_screen
-[13:01:14] [Render thread/INFO] [CitizenApercu/]: Capture 06_options_video (écran : net.minecraft.client.gui.screens.options.VideoSettingsScreen, GUI 480x270, échelle 4.0)
-[13:01:14] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: sound_options_screen
-[13:01:16] [Render thread/INFO] [CitizenApercu/]: Capture 07_options_son (écran : net.minecraft.client.gui.screens.options.SoundOptionsScreen, GUI 480x270, échelle 4.0)
-[13:01:19] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: join_multiplayer_screen
-[13:01:22] [Render thread/INFO] [CitizenApercu/]: Capture 08_multijoueur (écran : net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen, GUI 480x270, échelle 4.0)
-[13:01:24] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: citizen_credits
-[13:01:27] [Render thread/INFO] [CitizenApercu/]: Capture 09_credits (écran : de.keksuccino.fancymenu.customization.customgui.CustomGuiBaseScreen, GUI 640x360, échelle 3.0)
-[13:01:29] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: citizen_boutique
-[13:01:32] [Render thread/INFO] [CitizenApercu/]: Capture 10_boutique (écran : de.keksuccino.fancymenu.customization.customgui.CustomGuiBaseScreen, GUI 640x360, échelle 3.0)
-[13:01:34] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: net.neoforged.neoforge.client.gui.ModListScreen
-[13:01:37] [Render thread/INFO] [CitizenApercu/]: Capture 11_mods (écran : net.neoforged.neoforge.client.gui.ModListScreen, GUI 480x270, échelle 4.0)
-[13:01:38] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: language_select_screen
-[13:01:40] [Render thread/INFO] [CitizenApercu/]: Capture 12_langue (écran : net.minecraft.client.gui.screens.options.LanguageSelectScreen, GUI 480x270, échelle 4.0)
-[13:01:40] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: confirm_screen
-[13:01:42] [Render thread/INFO] [CitizenApercu/]: Capture 13_confirmation (écran : net.minecraft.client.gui.screens.ConfirmScreen, GUI 480x270, échelle 4.0)
-[13:01:42] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: disconnected_screen
-[13:01:44] [Render thread/INFO] [CitizenApercu/]: Capture 14_deconnexion (écran : net.minecraft.client.gui.screens.DisconnectedScreen, GUI 480x270, échelle 4.0)
-[13:01:46] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: progress_screen
-[13:01:46] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: connect_screen
-[13:01:46] [Render thread/INFO] [minecraft/ConnectScreen]: Connecting to mc312.boxtoplay.com, 26861
-[13:01:47] [Render thread/INFO] [CitizenApercu/]: Capture 15_connexion (écran : net.minecraft.client.gui.screens.ConnectScreen, GUI 480x270, échelle 4.0)
-[13:02:02] [Render thread/INFO] [CitizenApercu/]: Capture 16_apres_connexion (écran : net.minecraft.client.gui.screens.DisconnectedScreen, GUI 480x270, échelle 4.0)
-[13:02:02] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: generic_dirt_message_screen
-[13:02:03] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 1290 recipes
-[13:02:03] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1399 advancements
-[13:02:04] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
-[13:02:04] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
-[13:02:04] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: level_loading_screen
-[13:02:12] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
-[13:02:12] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
-[13:02:12] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
-[13:02:13] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
-[13:02:13] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
-[13:02:14] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 18 %
-[13:02:15] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 18 %
-[13:02:15] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 18 %
-[13:02:16] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
-[13:02:16] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
-[13:02:16] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
-[13:02:17] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
-[13:02:17] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
-[13:02:17] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
-[13:02:17] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 5453 ms
-[13:02:18] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:28bafc0f] logged in with entity id 5 at (-383.5, 68.0, 179.5)
-[13:02:18] [Server thread/INFO] [minecraft/MinecraftServer]: Dev a rejoint la partie
-[13:02:18] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: receiving_level_screen
-[13:02:19] [Render thread/INFO] [de.ke.fa.ne.pa.ha.ClientSideHandshakePacketLogic/]: [FANCYMENU] Connected to a server with FancyMenu installed: local:E:9c8d8da3
-[13:02:19] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2 advancements
-[13:02:19] [Server thread/INFO] [de.ke.fa.ne.pa.ha.ServerSideHandshakePacketLogic/]: [FANCYMENU] A client with FancyMenu installed joined the server: Dev
-[13:02:19] [Render thread/INFO] [CitizenApercu/]: Capture 17_chargement_monde (écran : net.minecraft.client.gui.screens.ReceivingLevelScreen, GUI 480x270, échelle 4.0)
-[13:02:23] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: pause_screen
-[13:02:24] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
-[13:02:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
-[13:02:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
-[13:02:24] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
-[13:02:26] [Render thread/INFO] [CitizenApercu/]: Capture 18_pause (écran : net.minecraft.client.gui.screens.PauseScreen, GUI 480x270, échelle 4.0)
-[13:02:27] [Render thread/INFO] [CitizenApercu/]: Banc d'essai Citizen terminé
-[13:02:28] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
-[13:02:28] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Déconnecté(e)
-[13:02:28] [Server thread/INFO] [minecraft/MinecraftServer]: Dev a quitté la partie
-[13:02:28] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
-[13:02:28] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
-[13:02:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
-[13:02:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
-[13:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
-[13:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
-[13:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
-[13:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (essai_citizen): All chunks are saved
-[13:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[13:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[13:02:30] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[13:02:30] [Render thread/INFO] [de.ke.fa.ut.re.ui.cu.CursorHandler/]: [FANCYMENU] Releasing FancyMenu-owned GLFW cursors during client shutdown..
-[13:02:30] [Render thread/INFO] [de.ke.fa.ut.re.ResourceHandlers/]: [FANCYMENU] Releasing all resources during client shutdown..
+[13:59:26] [Render thread/INFO] [de.ke.fa.ut.ri.ActionBridge/]: [FANCYMENU] Initializing ActionBridge message router
+[13:59:26] [Render thread/INFO] [de.ke.fa.ut.ri.ActionBridge/]: [FANCYMENU] ActionBridge message router initialized successfully
+[13:59:26] [Render thread/INFO] [de.ke.fa.ut.ri.BrowserHandler/]: [FANCYMENU] BrowserHandler successfully initialized!
+[13:59:26] [Render thread/INFO] [de.ke.ri.Rinku/]: [RINKU] Successfully initialized!
+[13:59:26] [Render thread/INFO] [de.ke.fa.ut.re.vi.ri.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager: Successfully extracted video player web resources
+[13:59:26] [Render thread/INFO] [de.ke.fa.ut.re.vi.ri.RinkuVideoManager/]: [FANCYMENU] RinkuVideoManager successfully initialized!
+[13:59:34] [Render thread/INFO] [CitizenApercu/]: Capture 01_menu_principal (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[13:59:36] [Render thread/INFO] [CitizenApercu/]: Capture 02_menu_survol_options (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[13:59:37] [Render thread/INFO] [CitizenApercu/]: Capture 03_menu_clic_rejoindre (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[13:59:38] [Render thread/INFO] [CitizenApercu/]: Capture 04_menu_survol_icone (écran : net.minecraft.client.gui.screens.TitleScreen, GUI 640x360, échelle 3.0)
+[13:59:38] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: options_screen
+[13:59:40] [Render thread/INFO] [CitizenApercu/]: Capture 05_options (écran : net.minecraft.client.gui.screens.options.OptionsScreen, GUI 480x270, échelle 4.0)
+[13:59:40] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: video_settings_screen
+[13:59:42] [Render thread/INFO] [CitizenApercu/]: Capture 06_options_video (écran : net.minecraft.client.gui.screens.options.VideoSettingsScreen, GUI 480x270, échelle 4.0)
+[13:59:43] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: sound_options_screen
+[13:59:45] [Render thread/INFO] [CitizenApercu/]: Capture 07_options_son (écran : net.minecraft.client.gui.screens.options.SoundOptionsScreen, GUI 480x270, échelle 4.0)
+[13:59:47] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: join_multiplayer_screen
+[13:59:50] [Render thread/INFO] [CitizenApercu/]: Capture 08_multijoueur (écran : net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen, GUI 480x270, échelle 4.0)
+[13:59:52] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: citizen_credits
+[13:59:55] [Render thread/INFO] [CitizenApercu/]: Capture 09_credits (écran : de.keksuccino.fancymenu.customization.customgui.CustomGuiBaseScreen, GUI 640x360, échelle 3.0)
+[13:59:58] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: citizen_boutique
+[14:00:00] [Render thread/INFO] [CitizenApercu/]: Capture 10_boutique (écran : de.keksuccino.fancymenu.customization.customgui.CustomGuiBaseScreen, GUI 640x360, échelle 3.0)
+[14:00:03] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: net.neoforged.neoforge.client.gui.ModListScreen
+[14:00:06] [Render thread/INFO] [CitizenApercu/]: Capture 11_mods (écran : net.neoforged.neoforge.client.gui.ModListScreen, GUI 480x270, échelle 4.0)
+[14:00:06] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: language_select_screen
+[14:00:08] [Render thread/INFO] [CitizenApercu/]: Capture 12_langue (écran : net.minecraft.client.gui.screens.options.LanguageSelectScreen, GUI 480x270, échelle 4.0)
+[14:00:08] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: confirm_screen
+[14:00:10] [Render thread/INFO] [CitizenApercu/]: Capture 13_confirmation (écran : net.minecraft.client.gui.screens.ConfirmScreen, GUI 480x270, échelle 4.0)
+[14:00:10] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: disconnected_screen
+[14:00:12] [Render thread/INFO] [CitizenApercu/]: Capture 14_deconnexion (écran : net.minecraft.client.gui.screens.DisconnectedScreen, GUI 480x270, échelle 4.0)
+[14:00:15] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: progress_screen
+[14:00:15] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: connect_screen
+[14:00:15] [Render thread/INFO] [minecraft/ConnectScreen]: Connecting to mc312.boxtoplay.com, 26861
+[14:00:15] [Render thread/INFO] [CitizenApercu/]: Capture 15_connexion (écran : net.minecraft.client.gui.screens.ConnectScreen, GUI 480x270, échelle 4.0)
+[14:00:30] [Render thread/INFO] [CitizenApercu/]: Capture 16_apres_connexion (écran : net.minecraft.client.gui.screens.DisconnectedScreen, GUI 480x270, échelle 4.0)
+[14:00:30] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: generic_dirt_message_screen
+[14:00:31] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 1290 recipes
+[14:00:32] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1399 advancements
+[14:00:32] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[14:00:32] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[14:00:33] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: level_loading_screen
+[14:00:41] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[14:00:41] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
+[14:00:42] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
+[14:00:42] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
+[14:00:43] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 2 %
+[14:00:43] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 18 %
+[14:00:44] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 18 %
+[14:00:44] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 18 %
+[14:00:45] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 18 %
+[14:00:45] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
+[14:00:46] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
+[14:00:46] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
+[14:00:47] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
+[14:00:47] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[14:00:47] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
+[14:00:47] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
+[14:00:47] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Préparation de la zone d'apparition : 51 %
+[14:00:47] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 6138 ms
+[14:00:48] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:1b06642d] logged in with entity id 61 at (5.5, 68.0, 4.5)
+[14:00:48] [Server thread/INFO] [minecraft/MinecraftServer]: Dev a rejoint la partie
+[14:00:48] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: receiving_level_screen
+[14:00:49] [Render thread/INFO] [de.ke.fa.ne.pa.ha.ClientSideHandshakePacketLogic/]: [FANCYMENU] Connected to a server with FancyMenu installed: local:E:6741968f
+[14:00:49] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2 advancements
+[14:00:49] [Server thread/INFO] [de.ke.fa.ne.pa.ha.ServerSideHandshakePacketLogic/]: [FANCYMENU] A client with FancyMenu installed joined the server: Dev
+[14:00:50] [Render thread/INFO] [CitizenApercu/]: Capture 17_chargement_monde (écran : net.minecraft.client.gui.screens.ReceivingLevelScreen, GUI 480x270, échelle 4.0)
+[14:00:53] [Render thread/INFO] [de.ke.fa.cu.la.ScreenCustomizationLayerHandler/]: [FANCYMENU] ScreenCustomizationLayer registered: pause_screen
+[14:00:54] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[14:00:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
+[14:00:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
+[14:00:54] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
+[14:00:56] [Render thread/INFO] [CitizenApercu/]: Capture 18_pause (écran : net.minecraft.client.gui.screens.PauseScreen, GUI 480x270, échelle 4.0)
+[14:00:59] [Render thread/INFO] [CitizenApercu/]: Capture 19_options_en_jeu (écran : net.minecraft.client.gui.screens.options.OptionsScreen, GUI 480x270, échelle 4.0)
+[14:01:00] [Render thread/INFO] [CitizenApercu/]: Banc d'essai Citizen terminé
+[14:01:00] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[14:01:01] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Déconnecté(e)
+[14:01:01] [Server thread/INFO] [minecraft/MinecraftServer]: Dev a quitté la partie
+[14:01:01] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[14:01:01] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[14:01:01] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[14:01:01] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[14:01:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:overworld
+[14:01:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_end
+[14:01:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Essai Citizen]'/minecraft:the_nether
+[14:01:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (essai_citizen): All chunks are saved
+[14:01:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:01:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:01:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:01:04] [Render thread/INFO] [de.ke.fa.ut.re.ui.cu.CursorHandler/]: [FANCYMENU] Releasing FancyMenu-owned GLFW cursors during client shutdown..
+[14:01:04] [Render thread/INFO] [de.ke.fa.ut.re.ResourceHandlers/]: [FANCYMENU] Releasing all resources during client shutdown..

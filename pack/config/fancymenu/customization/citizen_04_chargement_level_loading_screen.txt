@@ -17,60 +17,18 @@ menu_background {
   instance_identifier = fond_0
   background_type = image
   show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_ciel.jpg
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_chargement.jpg
   slide = false
   repeat_texture = false
   parallax = true
-  parallax_intensity_x = 0.012
-  parallax_intensity_y = 0.0072
+  parallax_intensity_x = 0.025
+  parallax_intensity_y = 0.015
   invert_parallax = false
   restart_animated_on_menu_load = false
 }
 
 menu_background {
   instance_identifier = fond_1
-  background_type = image
-  show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_montagnes.png
-  slide = false
-  repeat_texture = false
-  parallax = true
-  parallax_intensity_x = 0.022
-  parallax_intensity_y = 0.0132
-  invert_parallax = false
-  restart_animated_on_menu_load = false
-}
-
-menu_background {
-  instance_identifier = fond_2
-  background_type = image
-  show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_citadelle.png
-  slide = false
-  repeat_texture = false
-  parallax = true
-  parallax_intensity_x = 0.034
-  parallax_intensity_y = 0.0204
-  invert_parallax = false
-  restart_animated_on_menu_load = false
-}
-
-menu_background {
-  instance_identifier = fond_3
-  background_type = image
-  show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_premier_plan.png
-  slide = false
-  repeat_texture = false
-  parallax = true
-  parallax_intensity_x = 0.052
-  parallax_intensity_y = 0.0312
-  invert_parallax = false
-  restart_animated_on_menu_load = false
-}
-
-menu_background {
-  instance_identifier = fond_4
   background_type = image
   show_background = true
   image_path = [source:local]/config/fancymenu/assets/citizen/fonds/vignette_royale.png
@@ -139,7 +97,7 @@ element {
   sticky_anchor = false
   anchor_point = mid-centered
   x = -120
-  y = -120
+  y = -128
   width = 240
   height = 100
   stretch_x = false
@@ -170,7 +128,7 @@ element {
   sticky_anchor = false
   anchor_point = mid-centered
   x = -100
-  y = -112
+  y = -120
   width = 200
   height = 82
   stretch_x = false
@@ -201,7 +159,7 @@ element {
   sticky_anchor = false
   anchor_point = mid-centered
   x = -110
-  y = -26
+  y = -34
   width = 220
   height = 14
   stretch_x = false
@@ -216,4 +174,103 @@ element {
   nine_slice_texture = false
   restart_animated_on_menu_load = false
   image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = cadre_astuce
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -160
+  y = -54
+  width = 320
+  height = 44
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_cadre_astuce
+  [loading_requirement_container_meta:rc_cadre_astuce] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/panneaux/cadre_astuce.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = titre_astuce
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -50
+  y = -50
+  width = 100
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_titre_astuce
+  [loading_requirement_container_meta:rc_titre_astuce] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/textures/titre_astuce.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte_astuce
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -150
+  y = -38
+  width = 300
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte_astuce
+  [loading_requirement_container_meta:rc_texte_astuce] = [groups:][instances:]
+  source = ^^^{"placeholder":"randomtext","values":{"source":"/config/fancymenu/assets/citizen/textes/astuces_royaume.txt","interval":"8"}}^^^
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.75
+  parse_markdown = true
+  markdown_style_text_color = #EEE6D3
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
 }

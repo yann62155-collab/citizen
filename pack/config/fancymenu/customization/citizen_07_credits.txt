@@ -348,7 +348,7 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -81
+  x = 69
   y = 79
   width = 12
   height = 12

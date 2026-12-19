@@ -28,60 +28,18 @@ menu_background {
   instance_identifier = fond_0
   background_type = image
   show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_ciel.jpg
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_citizen.jpg
   slide = false
   repeat_texture = false
   parallax = true
-  parallax_intensity_x = 0.012
-  parallax_intensity_y = 0.0072
+  parallax_intensity_x = 0.025
+  parallax_intensity_y = 0.015
   invert_parallax = false
   restart_animated_on_menu_load = false
 }
 
 menu_background {
   instance_identifier = fond_1
-  background_type = image
-  show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_montagnes.png
-  slide = false
-  repeat_texture = false
-  parallax = true
-  parallax_intensity_x = 0.022
-  parallax_intensity_y = 0.0132
-  invert_parallax = false
-  restart_animated_on_menu_load = false
-}
-
-menu_background {
-  instance_identifier = fond_2
-  background_type = image
-  show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_citadelle.png
-  slide = false
-  repeat_texture = false
-  parallax = true
-  parallax_intensity_x = 0.034
-  parallax_intensity_y = 0.0204
-  invert_parallax = false
-  restart_animated_on_menu_load = false
-}
-
-menu_background {
-  instance_identifier = fond_3
-  background_type = image
-  show_background = true
-  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_premier_plan.png
-  slide = false
-  repeat_texture = false
-  parallax = true
-  parallax_intensity_x = 0.052
-  parallax_intensity_y = 0.0312
-  invert_parallax = false
-  restart_animated_on_menu_load = false
-}
-
-menu_background {
-  instance_identifier = fond_4
   background_type = image
   show_background = true
   image_path = [source:local]/config/fancymenu/assets/citizen/fonds/vignette_royale.png
@@ -391,7 +349,7 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = top-left
-  x = 55
+  x = 223
   y = 115
   width = 14
   height = 14
@@ -534,7 +492,7 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = top-left
-  x = 65
+  x = 215
   y = 155
   width = 12
   height = 12
@@ -677,7 +635,7 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = top-left
-  x = 65
+  x = 215
   y = 181
   width = 12
   height = 12
@@ -820,7 +778,7 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = top-left
-  x = 65
+  x = 215
   y = 207
   width = 12
   height = 12
@@ -963,7 +921,7 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = top-left
-  x = 65
+  x = 215
   y = 233
   width = 12
   height = 12
@@ -1106,7 +1064,7 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = top-left
-  x = 65
+  x = 215
   y = 259
   width = 12
   height = 12
